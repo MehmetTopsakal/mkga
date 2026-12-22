@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Konqueror (Editable Previews)
+Comment=Edit and save text in Embedded Advanced Text Editor
+Exec=@LAUNCH@ %U
+Icon=konqueror
+Terminal=false
+Categories=Qt;KDE;System;FileManager;
+StartupWMClass=konqueror

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mkga"
+version = "1.0.0"
+description = "Enable editable KatePart previews in Konqueror 23.08 on KDE Frameworks 5"
+requires-python = ">=3.9"
+readme = "README.md"
+
+[project.scripts]
+mkga = "mkga.__main__:main"
+
+[tool.setuptools]
+packages = ["mkga", "mkga.assets"]
+
+[tool.setuptools.package-data]
+mkga = ["assets/*"]

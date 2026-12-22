@@ -1,0 +1,4 @@
+#!/bin/sh
+export QT_PLUGIN_PATH="$HOME/.local/share/konqueror-editable/plugins${QT_PLUGIN_PATH:+:$QT_PLUGIN_PATH}"
+if [ "$#" = 0 ]; then set -- "$HOME"; fi
+exec /usr/bin/konqueror "$@"
