@@ -14,7 +14,7 @@ Requires Python 3.9+, Qt 5, KDE Frameworks 5 and the Debian-style KatePart path
 Run as your desktop user in a Python environment with pip.
 
 ```sh
-python -m pip install ./mkga-1.0.0-py3-none-linux_x86_64.whl
+(cd dist && python -m pip install ./mkga-1.0.0-py3-none-linux_x86_64.whl)
 mkga enable
 mkga status
 ```
